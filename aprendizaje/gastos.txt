@@ -1,0 +1,12 @@
+pollo 25000
+lechuga 2500 
+pan 3500
+huevo 12000
+leche 5000
+lechuga 2000
+manzana 3000
+uvas 12000
+guayaba 3000
+pintura 25000
+cafe 2000
+Pera 2000
